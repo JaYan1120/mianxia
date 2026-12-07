@@ -360,13 +360,6 @@ html[data-theme="dark"] .bg-grain {
     linear-gradient(148deg, #f2e9da 0%, #e4d3bd 50%, #d2bda6 100%);
 }
 
-.bg-preset-midnight {
-  background:
-    radial-gradient(860px 620px at 80% 4%, rgb(118 132 154 / 0.38), transparent 58%),
-    radial-gradient(760px 620px at 12% 84%, rgb(99 76 70 / 0.34), transparent 64%),
-    linear-gradient(148deg, #151a21 0%, #1c232c 48%, #262a2d 100%);
-}
-
 /* ==========================================================================
    Layout & shared elements
    ========================================================================== */
